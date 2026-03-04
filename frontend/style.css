@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 1rem;
+}
+
+.search-container {
+    margin-bottom: 1rem;
+}
+
+.search-container input[type="text"] {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 0.5rem;
+}
+
+.search-container button {
+    padding: 0.5rem 1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search-container button:hover {
+    background-color: #0056b3;
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.schedule-item {
+    display: flex;
+    margin-bottom: 15px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.schedule-item.talk {
+    border-left: 5px solid #28a745; /* Green for talks */
+}
+
+.schedule-item.break {
+    background-color: #e9ecef;
+    border-left: 5px solid #6c757d; /* Gray for breaks */
+    font-style: italic;
+    color: #555;
+}
+
+.schedule-time {
+    flex: 0 0 120px;
+    font-weight: bold;
+    color: #0056b3;
+}
+
+.schedule-details {
+    flex-grow: 1;
+}
+
+.schedule-details h3 {
+    margin-top: 0;
+    color: #007bff;
+}
+
+.schedule-details p {
+    margin: 5px 0;
+}
+
+.schedule-details .speakers {
+    font-size: 0.9em;
+    color: #666;
+}
+
+.schedule-details .category {
+    font-size: 0.8em;
+    background-color: #e0f7fa;
+    color: #007bff;
+    padding: 3px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-right: 5px;
+    margin-top: 5px;
+}
+
+.schedule-details .description {
+    font-size: 0.9em;
+    line-height: 1.5;
+    margin-top: 10px;
+}

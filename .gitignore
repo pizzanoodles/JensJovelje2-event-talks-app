@@ -1,0 +1,12 @@
+# Node.js
+/backend/node_modules
+/npm-debug.log*
+/yarn-debug.log*
+/.env
+
+# macOS
+.DS_Store
+
+# Frontend build artifacts (if any, though we are inlining for this project)
+# /dist
+# /build
